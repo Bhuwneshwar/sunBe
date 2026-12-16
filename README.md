@@ -11,6 +11,9 @@
 - **OEM & Battery Resilience**: Foreground service (`microphone`), `BOOT_COMPLETED` / `MY_PACKAGE_REPLACED` receiver, `WorkManager` watchdog, Quick Settings tile, Home screen widget, and OEM AutoStart deep links (Xiaomi/HyperOS, OPPO, realme, vivo, OnePlus, Samsung).
 - **Bilingual UI**: English & Hindi (`values-hi`).
 
+## Download APK
+- Pre-built debug APK: [`releases/sunBe-debug.apk`](releases/sunBe-debug.apk) (or check **GitHub Releases**)
+
 ## Build
 ```bash
 ./build.sh assembleDebug
