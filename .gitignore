@@ -1,0 +1,22 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+*/build/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Local environment / IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.swp
+captures/
+.navigation/
+.cxx/
+.kotlin/
+hs_err_pid*

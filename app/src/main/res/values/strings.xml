@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">sunBe</string>
+    <string name="accessibility_service_label">sunBe Smart Screen Lock</string>
+    <string name="accessibility_service_description">Allows sunBe to lock your screen via voice command while preserving fingerprint and face unlock.</string>
+    <string name="device_admin_label">sunBe Lock Fallback</string>
+    <string name="device_admin_description">Allows sunBe to lock the screen on devices where Accessibility Screen Lock is unavailable.</string>
+    <string name="tile_label">sunBe Listen</string>
+    <string name="widget_label">sunBe Voice Guard</string>
+    <string name="widget_status_listening">Listening (On-device)</string>
+    <string name="widget_status_paused">Paused</string>
+    <string name="widget_toggle">Toggle</string>
+    <string name="notif_channel_monitor_name">Always-On Voice &amp; Clap Monitor</string>
+    <string name="notif_channel_monitor_desc">Keeps sunBe listening offline on-device with minimal battery impact.</string>
+    <string name="notif_channel_alert_name">Find Phone Alert</string>
+    <string name="notif_channel_alert_desc">High-priority alert when sunBe triggers Find My Phone.</string>
+    <string name="notif_listening_title">sunBe is guarding offline</string>
+    <string name="notif_listening_body">On-device voice &amp; clap detection active • Zero cloud audio</string>
+    <string name="notif_mic_revoked_title">Microphone access paused</string>
+    <string name="notif_mic_revoked_body">Tap to grant microphone permission so sunBe can resume listening.</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_find_test">Stop Alert</string>
+
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_commands">Phrases</string>
+    <string name="nav_protection">Protect</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+</resources>

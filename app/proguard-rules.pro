@@ -1,0 +1,1 @@
+-keep class com.sunbe.voice.data.local.** { *; }

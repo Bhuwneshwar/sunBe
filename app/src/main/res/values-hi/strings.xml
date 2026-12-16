@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">sunBe</string>
+    <string name="accessibility_service_label">sunBe स्मार्ट स्क्रीन लॉक</string>
+    <string name="accessibility_service_description">फिंगरप्रिंट और फेस अनलॉक को सुरक्षित रखते हुए वॉइस कमांड से स्क्रीन लॉक करने की अनुमति देता है।</string>
+    <string name="device_admin_label">sunBe लॉक बैकअप</string>
+    <string name="device_admin_description">Accessibility लॉक उपलब्ध न होने पर स्क्रीन लॉक करने के लिए बैकअप अनुमति।</string>
+    <string name="tile_label">sunBe सुनना</string>
+    <string name="widget_label">sunBe वॉइस गार्ड</string>
+    <string name="widget_status_listening">ऑन-डिवाइस सक्रिय</string>
+    <string name="widget_status_paused">रुका हुआ</string>
+    <string name="widget_toggle">बदलें</string>
+    <string name="notif_channel_monitor_name">ऑन-डिवाइस वॉइस और क्लैप मॉनिटर</string>
+    <string name="notif_channel_monitor_desc">कम बैटरी में ऑफ़लाइन वॉइस और क्लैप पहचान चालू रखता है।</string>
+    <string name="notif_channel_alert_name">फ़ोन खोजें अलर्ट</string>
+    <string name="notif_channel_alert_desc">फ़ोन खोजने पर तेज़ अलार्म और फ्लैश अलर्ट।</string>
+    <string name="notif_listening_title">sunBe ऑफ़लाइन सुरक्षा सक्रिय है</string>
+    <string name="notif_listening_body">ऑन-डिवाइस वॉइस और ताली पहचान चालू • कोई क्लाउड अपलोड नहीं</string>
+    <string name="notif_mic_revoked_title">माइक्रोफ़ोन अनुमति रुकी हुई है</string>
+    <string name="notif_mic_revoked_body">सुनना फिर शुरू करने के लिए माइक्रोफ़ोन अनुमति दें।</string>
+    <string name="notif_action_pause">रोकें</string>
+    <string name="notif_action_find_test">अलर्ट रोकें</string>
+
+    <string name="nav_dashboard">होम</string>
+    <string name="nav_commands">वाक्यांश</string>
+    <string name="nav_protection">सुरक्षा</string>
+    <string name="nav_logs">लॉग</string>
+    <string name="nav_settings">सेटिंग्स</string>
+</resources>
